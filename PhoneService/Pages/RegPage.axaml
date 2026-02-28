@@ -1,0 +1,18 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="PhoneService.RegPage">
+  <StackPanel Margin="30" Spacing="10" Width="320">
+
+    <TextBlock Text="Регистрация (только клиент)" FontSize="22"/>
+
+    <TextBox Name="NameBC" Watermark="Имя (необязательно)"/>
+    <TextBox Name="LoginBC" Watermark="Логин"/>
+    <TextBox Name="PasswordBC" Watermark="Пароль" PasswordChar="*"/>
+
+    <TextBlock Name="ErrorTB" Foreground="Red"/>
+
+    <Button Content="Зарегистрироваться" Click="Register"/>
+    <Button Content="Назад" Click="Back_to_authorization"/>
+
+  </StackPanel>
+</UserControl>

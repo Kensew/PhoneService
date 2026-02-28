@@ -1,0 +1,22 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PhoneService.CreateOrderWindow"
+        Width="430" Height="520"
+        Title="Создание заказа">
+  <StackPanel Margin="15" Spacing="8">
+
+    <TextBlock Text="Устройство"/>
+    <ComboBox Name="DeviceCB" DisplayMemberBinding="{Binding Model}"/>
+
+    <TextBlock Text="Статус"/>
+    <ComboBox Name="StatusCB" DisplayMemberBinding="{Binding Name}"/>
+
+    <TextBlock Text="Мастер (опционально)"/>
+    <ComboBox Name="MasterCB" DisplayMemberBinding="{Binding Login}"/>
+
+    <TextBlock Text="Описание проблемы"/>
+    <TextBox Name="ProblemTBX" AcceptsReturn="True" Height="120"/>
+
+    <Button Content="Создать" Click="CreateBT" Margin="0,10,0,0"/>
+  </StackPanel>
+</Window>

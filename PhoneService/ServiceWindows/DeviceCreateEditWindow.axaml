@@ -1,0 +1,32 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PhoneService.DeviceCreateEditWindow"
+        Width="420" Height="520"
+        Title="Устройство">
+  <StackPanel Margin="15" Spacing="8">
+
+    <TextBlock Text="Тип устройства"/>
+    <ComboBox Name="TypeCB" DisplayMemberBinding="{Binding Name}"/>
+
+    <TextBlock Text="Бренд"/>
+    <TextBox Name="BrandTBX"/>
+
+    <TextBlock Text="Модель"/>
+    <TextBox Name="ModelTBX"/>
+
+    <TextBlock Text="Серийный номер / IMEI"/>
+    <TextBox Name="SerialTBX"/>
+
+    <TextBlock Text="Клиент (ФИО)"/>
+    <TextBox Name="ClientNameTBX"/>
+
+    <TextBlock Text="Телефон клиента"/>
+    <TextBox Name="ClientPhoneTBX"/>
+
+    <TextBlock Text="Примечание"/>
+    <TextBox Name="NotesTBX" AcceptsReturn="True" Height="80"/>
+
+    <Button Content="Сохранить" Click="SaveBT" Margin="0,10,0,0"/>
+
+  </StackPanel>
+</Window>

@@ -1,0 +1,24 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PhoneService.AddPartToOrderWindow"
+        Width="460" Height="520"
+        Title="Добавить запчасть в заказ">
+  <StackPanel Margin="15" Spacing="8">
+
+    <TextBlock Text="Запчасть"/>
+    <ComboBox Name="SparePartCB" DisplayMemberBinding="{Binding Name}"/>
+
+    <TextBlock Text="Кол-во"/>
+    <TextBox Name="QtyTBX" Text="1"/>
+
+    <TextBlock Text="Цена за единицу"/>
+    <TextBox Name="PriceTBX" Text="0"/>
+
+    <CheckBox Name="FromStockCB" Content="Со склада" IsChecked="True"/>
+
+    <TextBlock Name="HintTB" Opacity="0.8"/>
+
+    <Button Content="Добавить" Click="AddBT" Margin="0,10,0,0"/>
+
+  </StackPanel>
+</Window>

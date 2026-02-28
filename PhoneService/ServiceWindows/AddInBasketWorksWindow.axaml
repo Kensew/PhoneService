@@ -1,0 +1,23 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PhoneService.AddInBasketWorksWindow"
+        Width="420" Height="420"
+        Title="Добавить работу">
+  <StackPanel Margin="15" Spacing="8">
+
+    <TextBlock Text="Работа"/>
+    <ComboBox Name="WorkCB" DisplayMemberBinding="{Binding Name}"/>
+
+    <TextBlock Text="Кол-во"/>
+    <TextBox Name="QtyTBX" Text="1"/>
+
+    <TextBlock Text="Цена за единицу"/>
+    <TextBox Name="PriceTBX"/>
+
+    <TextBlock Text="Скидка"/>
+    <TextBox Name="DiscountTBX" Text="0"/>
+
+    <Button Content="Добавить" Click="AddBT" Margin="0,10,0,0"/>
+
+  </StackPanel>
+</Window>

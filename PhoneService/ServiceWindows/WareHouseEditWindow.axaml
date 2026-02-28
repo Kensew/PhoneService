@@ -1,0 +1,25 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PhoneService.WareHouseEditWindow"
+        Width="420" Height="420"
+        Title="Склад">
+  <StackPanel Margin="15" Spacing="8">
+
+    <TextBlock Name="HeaderTB" FontSize="16"/>
+
+    <TextBlock Text="Кол-во"/>
+    <TextBox Name="QtyTBX"/>
+
+    <TextBlock Text="Минимум"/>
+    <TextBox Name="MinQtyTBX"/>
+
+    <TextBlock Text="Локация"/>
+    <TextBox Name="LocationTBX"/>
+
+    <TextBlock Text="Средняя закупочная"/>
+    <TextBox Name="AvgPriceTBX"/>
+
+    <Button Content="Сохранить" Click="SaveBT" Margin="0,10,0,0"/>
+
+  </StackPanel>
+</Window>

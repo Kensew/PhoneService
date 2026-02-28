@@ -1,0 +1,1119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\PhoneService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\styles\\global.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\styles\\global.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\phoneservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\phoneservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\orderspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\orderspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\converters\\statusconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\converters\\statusconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\ordersparepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\ordersparepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\orderspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\orderspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\warehousecomecreateeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\warehousecomecreateeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\basketworkspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\basketworkspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\warehousecomeadditemwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\warehousecomeadditemwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\warehousecomeadditemwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\warehousecomeadditemwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\warehousecomecreateeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\warehousecomecreateeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\basketworkspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\basketworkspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\orderelementspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\orderelementspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\orderelementspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\orderelementspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\addparttoorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\addparttoorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\addparttoorderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\addparttoorderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228021511_db5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhoneService\\Migrations\\20260228021511_db5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\connection\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\connection\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\changestatusorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\changestatusorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\changestatusorderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\changestatusorderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\warehousecome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\warehousecome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228020807_db4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhoneService\\Migrations\\20260228020807_db4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228020311_db3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhoneService\\Migrations\\20260228020311_db3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228015713_dbsecond.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhoneService\\Migrations\\20260228015713_dbsecond.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228015234_dbfirst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhoneService\\Migrations\\20260228015234_dbfirst.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\createorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\createorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228014659_dbfix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhoneService\\Migrations\\20260228014659_dbfix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\workspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\workspage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\devicespage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\devicespage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\devicespage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\devicespage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\devicecreateeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\devicecreateeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\devicecreateeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\devicecreateeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\warehousecomepage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\warehousecomepage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\warehousecomepage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\warehousecomepage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\workspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\workspage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\warehousenowpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\warehousenowpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\warehousenowpage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\warehousenowpage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\regpage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\regpage.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\regpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\regpage.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\warehouseeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\warehouseeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\sparepartcreateeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\sparepartcreateeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\warehouseeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\warehouseeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\sparepartcreateeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\sparepartcreateeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\auth.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\auth.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\pages\\auth.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\pages\\auth.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\addinbasketworkswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\addinbasketworkswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\addinbasketworkswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\addinbasketworkswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\createorderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\createorderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\workcreateeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\workcreateeditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\servicewindows\\workcreateeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\servicewindows\\workcreateeditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\work.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\work.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\warehousecomeelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\warehousecomeelement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\sparepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\sparepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\listofworkbyorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\listofworkbyorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\classes\\devicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\classes\\devicetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\migrations\\20260226195139_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\migrations\\20260226195139_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|c:\\users\\admin\\source\\repos\\phoneservice\\phoneservice\\migrations\\20260227150912_second2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{636685F5-58FF-4DC0-A540-228003665F88}|PhoneService\\PhoneService.csproj|solutionrelative:phoneservice\\migrations\\20260227150912_second2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StatusConverters.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Converters\\StatusConverters.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Converters\\StatusConverters.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Converters\\StatusConverters.cs",
+              "RelativeToolTip": "PhoneService\\Converters\\StatusConverters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T03:04:35.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WareHouseComeAddItemWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseComeAddItemWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\WareHouseComeAddItemWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseComeAddItemWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\WareHouseComeAddItemWindow.axaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:33:35.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrdersPage.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\OrdersPage.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\OrdersPage.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\OrdersPage.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\OrdersPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T21:56:07.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BasketWorksPage.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\BasketWorksPage.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\BasketWorksPage.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\BasketWorksPage.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\BasketWorksPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T22:21:23.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrdersPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\OrdersPage.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\OrdersPage.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\OrdersPage.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\OrdersPage.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T21:56:07.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderElementsPage.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\OrderElementsPage.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\OrderElementsPage.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\OrderElementsPage.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\OrderElementsPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T22:20:17.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\App.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\App.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\App.axaml.cs",
+              "RelativeToolTip": "PhoneService\\App.axaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAnwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:11:38.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PhoneService.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\PhoneService.csproj",
+              "RelativeDocumentMoniker": "PhoneService\\PhoneService.csproj",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\PhoneService.csproj",
+              "RelativeToolTip": "PhoneService\\PhoneService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-26T20:12:29.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Global.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Styles\\Global.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Styles\\Global.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Styles\\Global.axaml",
+              "RelativeToolTip": "PhoneService\\Styles\\Global.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-28T01:11:49.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WareHouseComeAddItemWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseComeAddItemWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\WareHouseComeAddItemWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseComeAddItemWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\WareHouseComeAddItemWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T11:33:35.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderSparePart.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\OrderSparePart.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\OrderSparePart.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\OrderSparePart.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\OrderSparePart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:44:38.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WareHouseComeCreateEditWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseComeCreateEditWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\WareHouseComeCreateEditWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseComeCreateEditWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\WareHouseComeCreateEditWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T11:32:51.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WareHouseComeCreateEditWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseComeCreateEditWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\WareHouseComeCreateEditWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseComeCreateEditWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\WareHouseComeCreateEditWindow.axaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:32:51.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddPartToOrderWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\AddPartToOrderWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\AddPartToOrderWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\AddPartToOrderWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\AddPartToOrderWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T11:47:00.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderElementsPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\OrderElementsPage.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\OrderElementsPage.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\OrderElementsPage.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\OrderElementsPage.axaml.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAIwIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:20:17.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BasketWorksPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\BasketWorksPage.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\BasketWorksPage.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\BasketWorksPage.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\BasketWorksPage.axaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAwFIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:21:23.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WareHouseCome.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\WareHouseCome.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\WareHouseCome.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\WareHouseCome.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\WareHouseCome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:44:20.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Order.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\Order.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Order.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:43:16.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AddPartToOrderWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\AddPartToOrderWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\AddPartToOrderWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\AddPartToOrderWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\AddPartToOrderWindow.axaml.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwEoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:47:00.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Connection\\Database.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Connection\\Database.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Connection\\Database.cs",
+              "RelativeToolTip": "PhoneService\\Connection\\Database.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAIwFEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T18:14:53.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChangeStatusOrderWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\ChangeStatusOrderWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\ChangeStatusOrderWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\ChangeStatusOrderWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\ChangeStatusOrderWindow.axaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:22:43.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CreateOrderWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\CreateOrderWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\CreateOrderWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\CreateOrderWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\CreateOrderWindow.axaml.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAnwDQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:19:26.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260228021511_db5.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228021511_db5.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Migrations\\20260228021511_db5.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228021511_db5.cs",
+              "RelativeToolTip": "PhoneService\\Migrations\\20260228021511_db5.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:15:11.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChangeStatusOrderWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\ChangeStatusOrderWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\ChangeStatusOrderWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\ChangeStatusOrderWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\ChangeStatusOrderWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T22:22:44.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WorksPage.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WorksPage.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\WorksPage.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WorksPage.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\WorksPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T20:17:16.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260228015234_dbfirst.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228015234_dbfirst.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Migrations\\20260228015234_dbfirst.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228015234_dbfirst.cs",
+              "RelativeToolTip": "PhoneService\\Migrations\\20260228015234_dbfirst.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T01:52:34.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260228020807_db4.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228020807_db4.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Migrations\\20260228020807_db4.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228020807_db4.cs",
+              "RelativeToolTip": "PhoneService\\Migrations\\20260228020807_db4.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:08:07.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260228020311_db3.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228020311_db3.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Migrations\\20260228020311_db3.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228020311_db3.cs",
+              "RelativeToolTip": "PhoneService\\Migrations\\20260228020311_db3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T02:03:11.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260228015713_dbsecond.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228015713_dbsecond.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Migrations\\20260228015713_dbsecond.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228015713_dbsecond.cs",
+              "RelativeToolTip": "PhoneService\\Migrations\\20260228015713_dbsecond.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T01:57:13.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DevicesPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\DevicesPage.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\DevicesPage.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\DevicesPage.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\DevicesPage.axaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:14:58.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260228014659_dbfix.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228014659_dbfix.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Migrations\\20260228014659_dbfix.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260228014659_dbfix.cs",
+              "RelativeToolTip": "PhoneService\\Migrations\\20260228014659_dbfix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T01:46:59.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DevicesPage.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\DevicesPage.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\DevicesPage.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\DevicesPage.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\DevicesPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T20:14:59.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\App.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\App.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\App.axaml",
+              "RelativeToolTip": "PhoneService\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T20:11:36.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DeviceCreateEditWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\DeviceCreateEditWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\DeviceCreateEditWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\DeviceCreateEditWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\DeviceCreateEditWindow.axaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAIwDwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:16:33.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DeviceCreateEditWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\DeviceCreateEditWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\DeviceCreateEditWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\DeviceCreateEditWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\DeviceCreateEditWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T20:16:33.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20260227150912_second2.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260227150912_second2.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Migrations\\20260227150912_second2.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260227150912_second2.cs",
+              "RelativeToolTip": "PhoneService\\Migrations\\20260227150912_second2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T15:09:12.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Device.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\Device.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Device.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\Device.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:42:51.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "WarehouseComePage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WarehouseComePage.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\WarehouseComePage.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WarehouseComePage.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\WarehouseComePage.axaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:30:19.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "WarehouseNowPage.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WarehouseNowPage.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\WarehouseNowPage.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WarehouseNowPage.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\WarehouseNowPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T11:01:58.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "WarehouseComePage.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WarehouseComePage.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\WarehouseComePage.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WarehouseComePage.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\WarehouseComePage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T11:30:19.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "WorksPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WorksPage.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\WorksPage.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WorksPage.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\WorksPage.axaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAmwCwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:17:16.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "WarehouseNowPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WarehouseNowPage.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\WarehouseNowPage.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\WarehouseNowPage.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\WarehouseNowPage.axaml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAIwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:01:58.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RegPage.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\RegPage.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\RegPage.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\RegPage.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\RegPage.axaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:14:11.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "RegPage.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\RegPage.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\RegPage.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\RegPage.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\RegPage.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T20:14:11.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SparePartCreateEditWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\SparePartCreateEditWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\SparePartCreateEditWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\SparePartCreateEditWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\SparePartCreateEditWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T11:02:42.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "WareHouseEditWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseEditWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\WareHouseEditWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseEditWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\WareHouseEditWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-27T11:03:29.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "WareHouseEditWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseEditWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\WareHouseEditWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WareHouseEditWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\WareHouseEditWindow.axaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:03:29.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SparePartCreateEditWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\SparePartCreateEditWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\SparePartCreateEditWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\SparePartCreateEditWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\SparePartCreateEditWindow.axaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwCkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T11:02:41.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Auth.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\Auth.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\Auth.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\Auth.axaml.cs",
+              "RelativeToolTip": "PhoneService\\Pages\\Auth.axaml.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:13:07.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Auth.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\Auth.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\Pages\\Auth.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Pages\\Auth.axaml",
+              "RelativeToolTip": "PhoneService\\Pages\\Auth.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T20:13:07.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "AddInBasketWorksWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\AddInBasketWorksWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\AddInBasketWorksWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\AddInBasketWorksWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\AddInBasketWorksWindow.axaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T22:22:11.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AddInBasketWorksWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\AddInBasketWorksWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\AddInBasketWorksWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\AddInBasketWorksWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\AddInBasketWorksWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T22:22:11.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CreateOrderWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\CreateOrderWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\CreateOrderWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\CreateOrderWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\CreateOrderWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T22:19:26.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "WorkCreateEditWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WorkCreateEditWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\WorkCreateEditWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WorkCreateEditWindow.axaml",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\WorkCreateEditWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T20:17:56.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "WorkCreateEditWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WorkCreateEditWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\ServiceWindows\\WorkCreateEditWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\ServiceWindows\\WorkCreateEditWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\ServiceWindows\\WorkCreateEditWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T20:17:56.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20260226195139_first.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260226195139_first.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Migrations\\20260226195139_first.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Migrations\\20260226195139_first.cs",
+              "RelativeToolTip": "PhoneService\\Migrations\\20260226195139_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T19:51:40.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Work.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Work.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\Work.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Work.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\Work.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:43:26.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "WareHouse.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\WareHouse.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\WareHouse.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\WareHouse.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\WareHouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:44:01.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\User.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\User.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\User.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:42:40.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Supplier.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\Supplier.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Supplier.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:44:12.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "SparePart.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\SparePart.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\SparePart.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\SparePart.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\SparePart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:43:52.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Role.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\Role.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\Role.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:42:24.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "PhoneService\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\MainWindow.axaml",
+              "RelativeToolTip": "PhoneService\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-26T17:08:19.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PhoneService\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\MainWindow.axaml.cs",
+              "RelativeToolTip": "PhoneService\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:08:17.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "WareHouseComeElement.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\WareHouseComeElement.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\WareHouseComeElement.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\WareHouseComeElement.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\WareHouseComeElement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:44:29.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\OrderStatus.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:43:04.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ListOfWorkByOrder.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\ListOfWorkByOrder.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\ListOfWorkByOrder.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\ListOfWorkByOrder.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\ListOfWorkByOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:43:39.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "DeviceType.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\DeviceType.cs",
+              "RelativeDocumentMoniker": "PhoneService\\Classes\\DeviceType.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\PhoneService\\PhoneService\\Classes\\DeviceType.cs",
+              "RelativeToolTip": "PhoneService\\Classes\\DeviceType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:48:25.681Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

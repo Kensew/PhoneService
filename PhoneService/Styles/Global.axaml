@@ -1,0 +1,123 @@
+﻿<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+  <Styles.Resources>
+
+    <!-- Акцент (как в Circus-стиле, фиолетовый) -->
+    <SolidColorBrush x:Key="BrandPrimaryBrush" Color="#7C3AED"/>
+    <SolidColorBrush x:Key="BrandPrimaryHoverBrush" Color="#6D28D9"/>
+    <SolidColorBrush x:Key="BrandOnPrimaryBrush" Color="#FFFFFF"/>
+
+    <!-- Тёмные поверхности -->
+    <SolidColorBrush x:Key="Surface0" Color="#0F1117"/>
+    <SolidColorBrush x:Key="Surface1" Color="#131724"/>
+    <SolidColorBrush x:Key="Surface2" Color="#171B2A"/>
+    <SolidColorBrush x:Key="SurfaceHover" Color="#1F2433"/>
+    <SolidColorBrush x:Key="SurfacePressed" Color="#2A3146"/>
+
+    <SolidColorBrush x:Key="BorderBrushLow" Color="#262C3A"/>
+    <SolidColorBrush x:Key="TextMuted" Color="#9CA3AF"/>
+
+    <Thickness x:Key="PagePadding">16</Thickness>
+    <CornerRadius x:Key="CardRadius">12</CornerRadius>
+    <CornerRadius x:Key="ControlRadius">10</CornerRadius>
+
+  </Styles.Resources>
+
+  <!-- База -->
+  <Style Selector="Window, UserControl">
+    <Setter Property="Background" Value="{DynamicResource Surface0}"/>
+  </Style>
+
+  <Style Selector="TextBlock.muted">
+    <Setter Property="Foreground" Value="{DynamicResource TextMuted}"/>
+  </Style>
+
+  <!-- Карточки/панели -->
+  <Style Selector="Border.card">
+    <Setter Property="Background" Value="{DynamicResource Surface1}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderBrushLow}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="CornerRadius" Value="{DynamicResource CardRadius}"/>
+    <Setter Property="Padding" Value="12"/>
+  </Style>
+
+  <Style Selector="Border.toolbar">
+    <Setter Property="Background" Value="{DynamicResource Surface1}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderBrushLow}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="CornerRadius" Value="{DynamicResource CardRadius}"/>
+    <Setter Property="Padding" Value="10"/>
+  </Style>
+
+  <!-- ===== КНОПКИ: ГЛОБАЛЬНО ===== -->
+  <!-- Делает ВСЕ кнопки “красивыми” + одинаковой высоты -->
+  <Style Selector="Button">
+    <Setter Property="Background" Value="{DynamicResource Surface2}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderBrushLow}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="CornerRadius" Value="{DynamicResource ControlRadius}"/>
+
+    <Setter Property="Padding" Value="12,9"/>
+    <Setter Property="MinHeight" Value="40"/>
+    <Setter Property="MinWidth" Value="120"/>
+
+    <!-- чтобы в боковых StackPanel кнопки заполняли ширину -->
+    <Setter Property="HorizontalAlignment" Value="Stretch"/>
+    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+  </Style>
+
+  <Style Selector="Button:pointerover">
+    <Setter Property="Background" Value="{DynamicResource SurfaceHover}"/>
+  </Style>
+
+  <Style Selector="Button:pressed">
+    <Setter Property="Background" Value="{DynamicResource SurfacePressed}"/>
+  </Style>
+
+  <Style Selector="Button:disabled">
+    <Setter Property="Opacity" Value="0.55"/>
+  </Style>
+
+  <!-- Акцентная кнопка (если где-то захочешь: Classes="primary") -->
+  <Style Selector="Button.primary">
+    <Setter Property="Background" Value="{DynamicResource BrandPrimaryBrush}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BrandPrimaryBrush}"/>
+    <Setter Property="Foreground" Value="{DynamicResource BrandOnPrimaryBrush}"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+  <Style Selector="Button.primary:pointerover">
+    <Setter Property="Background" Value="{DynamicResource BrandPrimaryHoverBrush}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BrandPrimaryHoverBrush}"/>
+  </Style>
+
+  <!-- Поля -->
+  <Style Selector="TextBox, ComboBox">
+    <Setter Property="Background" Value="{DynamicResource Surface2}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderBrushLow}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="CornerRadius" Value="{DynamicResource ControlRadius}"/>
+  </Style>
+
+  <!-- DataGrid -->
+  <Style Selector="DataGrid">
+    <Setter Property="Background" Value="{DynamicResource Surface1}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderBrushLow}"/>
+    <Setter Property="BorderThickness" Value="1"/>
+    <Setter Property="RowHeight" Value="40"/>
+    <Setter Property="HeadersVisibility" Value="All"/>
+    <Setter Property="CanUserSortColumns" Value="True"/>
+    <Setter Property="IsReadOnly" Value="True"/>
+  </Style>
+
+  <Style Selector="DataGridColumnHeader">
+    <Setter Property="Background" Value="{DynamicResource Surface2}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource BorderBrushLow}"/>
+    <Setter Property="FontWeight" Value="SemiBold"/>
+  </Style>
+
+  <Style Selector="DataGridRow:pointerover">
+    <Setter Property="Background" Value="#182033"/>
+  </Style>
+
+</Styles>

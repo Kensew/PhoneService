@@ -1,0 +1,62 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:conv="clr-namespace:PhoneService.Converters"
+             x:Class="PhoneService.OrdersPage">
+
+  <UserControl.Resources>
+    <conv:ReadyForPickupBackgroundConverter x:Key="ReadyBg"/>
+    <conv:ReadyForPickupBorderConverter x:Key="ReadyBorder"/>
+  </UserControl.Resources>
+
+  <DockPanel Margin="10">
+
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="8">
+      <Button Content="Устройства" Click="ToDevicesBT"/>
+      <Button Content="Работы" Click="ToWorksBT"/>
+      <Button Content="Заказы" IsEnabled="False"/>
+      <Button Name="WarehouseNavBTN" Content="Склад" Click="ToWarehouseBT"/>
+      <Button Content="Выйти" Click="ToAuth"/>
+    </StackPanel>
+
+    <StackPanel DockPanel.Dock="Left" Width="190" Margin="0,10,10,0" Spacing="8">
+      <TextBlock Text="Действия" FontWeight="Bold"/>
+      <Button Name="CreateOrderBTN" Content="Создать заказ" Click="CreateOrderBT"/>
+      <Button Name="OpenBTN" Content="Открыть" Click="OpenBT"/>
+      <Button Name="ChangeStatusBTN" Content="Сменить статус" Click="ChangeStatusBT"/>
+      <Button Name="DeleteBTN" Content="Удалить" Click="DeleteBT"/>
+    </StackPanel>
+
+    <DataGrid Name="OrdersDataGrid"
+              Margin="0,10,0,0"
+              AutoGenerateColumns="False"
+              IsReadOnly="True"
+              GridLinesVisibility="All">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="70"/>
+        <DataGridTextColumn Header="Дата" Binding="{Binding CreatedAt}" Width="160"/>
+        <DataGridTextColumn Header="Устройство" Binding="{Binding Device.Model}" Width="140"/>
+        <DataGridTextColumn Header="Бренд" Binding="{Binding Device.Brand}" Width="120"/>
+
+        <DataGridTemplateColumn Header="Статус" Width="170">
+          <DataGridTemplateColumn.CellTemplate>
+            <DataTemplate>
+              <Border CornerRadius="8"
+                      Padding="10,4"
+                      BorderThickness="1"
+                      Background="{Binding Status.Name, Converter={StaticResource ReadyBg}}"
+                      BorderBrush="{Binding Status.Name, Converter={StaticResource ReadyBorder}}">
+                <TextBlock Text="{Binding Status.Name}"/>
+              </Border>
+            </DataTemplate>
+          </DataGridTemplateColumn.CellTemplate>
+        </DataGridTemplateColumn>
+
+        <DataGridTextColumn Header="Итого" Binding="{Binding Total}" Width="90"/>
+        <DataGridTextColumn Header="Работы" Binding="{Binding LaborTotal}" Width="90"/>
+        <DataGridTextColumn Header="Запчасти" Binding="{Binding PartsTotal}" Width="90"/>
+        <DataGridTextColumn Header="Мастер" Binding="{Binding Master.Login}" Width="120"/>
+      </DataGrid.Columns>
+    </DataGrid>
+
+  </DockPanel>
+</UserControl>

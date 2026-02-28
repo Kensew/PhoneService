@@ -1,0 +1,39 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="PhoneService.BasketWorksPage">
+  <DockPanel Margin="10">
+
+    <!-- TOP: навигация -->
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="8">
+      <Button Content="Устройства" Click="ToDevicesBT"/>
+      <Button Content="Работы" Click="ToWorksBT"/>
+      <Button Content="Заказы" Click="ToOrdersBT"/>
+      <Button Content="Назад к заказу" Click="BackBT"/>
+      <Button Content="Выйти" Click="ToAuth"/>
+    </StackPanel>
+
+    <!-- LEFT: CRUD -->
+    <StackPanel DockPanel.Dock="Left" Width="190" Margin="0,10,10,0" Spacing="8">
+      <TextBlock Text="Действия" FontWeight="Bold"/>
+      <Button Content="Добавить" Click="AddBT"/>
+      <Button Content="Удалить" Click="DeleteBT"/>
+      <Button Content="Сохранить в БД" Click="SaveToDbBT"/>
+    </StackPanel>
+
+    <!-- CONTENT -->
+    <DataGrid Name="BasketGrid"
+              Margin="0,10,0,0"
+              AutoGenerateColumns="False"
+              IsReadOnly="True"
+              GridLinesVisibility="All">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="Работа" Binding="{Binding Work.Name}" Width="240"/>
+        <DataGridTextColumn Header="Кол-во" Binding="{Binding Qty}" Width="90"/>
+        <DataGridTextColumn Header="Цена" Binding="{Binding UnitPrice}" Width="100"/>
+        <DataGridTextColumn Header="Скидка" Binding="{Binding Discount}" Width="100"/>
+        <DataGridTextColumn Header="Сумма" Binding="{Binding LineTotal}" Width="110"/>
+      </DataGrid.Columns>
+    </DataGrid>
+
+  </DockPanel>
+</UserControl>

@@ -1,0 +1,60 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="PhoneService.OrderElementsPage">
+  <DockPanel Margin="10">
+
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="8">
+      <Button Content="Устройства" Click="ToDevicesBT"/>
+      <Button Content="Работы" Click="ToWorksBT"/>
+      <Button Content="Заказы" Click="ToOrdersBT"/>
+      <Button Name="WarehouseNavBTN" Content="Склад" Click="ToWarehouseBT"/>
+      <Button Content="Выйти" Click="ToAuth"/>
+    </StackPanel>
+
+    <StackPanel DockPanel.Dock="Left" Width="190" Margin="0,10,10,0" Spacing="8">
+      <TextBlock Text="Действия" FontWeight="Bold"/>
+      <Button Name="BasketBTN" Content="Корзина работ" Click="ToBasketBT"/>
+      <Button Name="AddPartBTN" Content="Добавить запчасть" Click="AddPartBT"/>
+      <Button Name="DeletePartBTN" Content="Удалить запчасть" Click="DeletePartBT"/>
+      <Button Name="ChangeStatusBTN" Content="Сменить статус" Click="ChangeStatusBT"/>
+      <Button Content="Назад" Click="BackBT"/>
+    </StackPanel>
+
+    <StackPanel Margin="0,10,0,0" Spacing="6">
+      <TextBlock Name="HeaderTB" FontSize="18"/>
+      <TextBlock Name="InfoTB"/>
+
+      <TextBlock Text="Работы (в БД)" FontSize="14"/>
+      <DataGrid Name="WorksGrid"
+                AutoGenerateColumns="False"
+                IsReadOnly="True"
+                GridLinesVisibility="All"
+                Height="210">
+        <DataGrid.Columns>
+          <DataGridTextColumn Header="Работа" Binding="{Binding Work.Name}" Width="260"/>
+          <DataGridTextColumn Header="Кол-во" Binding="{Binding Qty}" Width="90"/>
+          <DataGridTextColumn Header="Цена" Binding="{Binding UnitPrice}" Width="100"/>
+          <DataGridTextColumn Header="Скидка" Binding="{Binding Discount}" Width="100"/>
+          <DataGridTextColumn Header="Сумма" Binding="{Binding LineTotal}" Width="110"/>
+        </DataGrid.Columns>
+      </DataGrid>
+
+      <TextBlock Text="Запчасти (в БД)" FontSize="14"/>
+      <DataGrid Name="PartsGrid"
+                AutoGenerateColumns="False"
+                IsReadOnly="True"
+                GridLinesVisibility="All"
+                Height="210">
+        <DataGrid.Columns>
+          <DataGridTextColumn Header="Запчасть" Binding="{Binding SparePart.Name}" Width="260"/>
+          <DataGridTextColumn Header="Кол-во" Binding="{Binding Qty}" Width="90"/>
+          <DataGridTextColumn Header="Цена" Binding="{Binding UnitPrice}" Width="100"/>
+          <DataGridTextColumn Header="Сумма" Binding="{Binding LineTotal}" Width="110"/>
+          <DataGridTextColumn Header="Со склада" Binding="{Binding FromStock}" Width="100"/>
+        </DataGrid.Columns>
+      </DataGrid>
+
+    </StackPanel>
+
+  </DockPanel>
+</UserControl>

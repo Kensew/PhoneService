@@ -1,0 +1,13 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PhoneService.ChangeStatusOrderWindow"
+        Width="420" Height="220"
+        Title="Сменить статус">
+  <StackPanel Margin="15" Spacing="8">
+
+    <TextBlock Text="Новый статус"/>
+    <ComboBox Name="StatusCB" DisplayMemberBinding="{Binding Name}"/>
+
+    <Button Content="Сохранить" Click="SaveBT" Margin="0,10,0,0"/>
+  </StackPanel>
+</Window>

@@ -1,0 +1,46 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="PhoneService.DevicesPage">
+  <DockPanel Margin="10">
+
+    <!-- TOP: навигация -->
+    <StackPanel DockPanel.Dock="Top" Spacing="6">
+      <StackPanel Orientation="Horizontal" Spacing="8">
+        <Button Content="Устройства" IsEnabled="False"/>
+        <Button Content="Работы" Click="ToWorksBT"/>
+        <Button Content="Заказы" Click="ToOrdersBT"/>
+        <Button Name="WarehouseNavBTN" Content="Склад" Click="ToWarehouseBT"/>
+        <Button Content="Выйти" Click="ToAuth"/>
+      </StackPanel>
+
+      <TextBlock Name="ErrorTB" Foreground="Red"/>
+    </StackPanel>
+
+    <!-- LEFT: CRUD -->
+    <StackPanel DockPanel.Dock="Left" Width="190" Margin="0,10,10,0" Spacing="8">
+      <TextBlock Text="Действия" FontWeight="Bold"/>
+      <Button Name="CreateEditBTN" Content="Создать/Редактировать" Click="CreateEditBT"/>
+      <Button Name="DeleteBTN" Content="Удалить" Click="DeleteBT"/>
+    </StackPanel>
+
+    <!-- CONTENT -->
+    <DataGrid Name="DeviceDataGrid"
+              Margin="0,10,0,0"
+              AutoGenerateColumns="False"
+              IsReadOnly="True"
+              GridLinesVisibility="All">
+
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="70"/>
+        <DataGridTextColumn Header="Тип" Binding="{Binding DeviceType.Name}" Width="120"/>
+        <DataGridTextColumn Header="Бренд" Binding="{Binding Brand}" Width="120"/>
+        <DataGridTextColumn Header="Модель" Binding="{Binding Model}" Width="140"/>
+        <DataGridTextColumn Header="Серийный/IMEI" Binding="{Binding SerialNumber}" Width="150"/>
+        <DataGridTextColumn Header="Клиент" Binding="{Binding ClientName}" Width="160"/>
+        <DataGridTextColumn Header="Телефон" Binding="{Binding ClientPhone}" Width="130"/>
+        <DataGridTextColumn Header="Примечание" Binding="{Binding Notes}" Width="220"/>
+      </DataGrid.Columns>
+
+    </DataGrid>
+  </DockPanel>
+</UserControl>

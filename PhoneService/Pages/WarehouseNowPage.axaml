@@ -1,0 +1,43 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="PhoneService.WarehouseNowPage">
+  <DockPanel Margin="10">
+
+    <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="8">
+      <Button Content="Устройства" Click="ToDevicesBT"/>
+      <Button Content="Работы" Click="ToWorksBT"/>
+      <Button Content="Заказы" Click="ToOrdersBT"/>
+      <Button Content="Склад" IsEnabled="False"/>
+      <Button Content="Выйти" Click="ToAuth"/>
+    </StackPanel>
+
+    <StackPanel DockPanel.Dock="Left" Width="190" Margin="0,10,10,0" Spacing="8">
+      <TextBlock Text="Действия" FontWeight="Bold"/>
+      <Button Name="ToComesBTN" Content="Приходы" Click="ToComesBT"/>
+      <Button Name="CreateSparePartBTN" Content="Создать запчасть" Click="CreateSparePartBT"/>
+      <Button Name="EditSparePartBTN" Content="Редактировать запчасть" Click="EditSparePartBT"/>
+      <Button Name="EditWarehouseBTN" Content="Редактировать склад" Click="EditWarehouseBT"/>
+      <Button Name="DeleteSparePartBTN" Content="Удалить запчасть" Click="DeleteSparePartBT"/>
+      <Button Content="Обновить" Click="RefreshBT"/>
+    </StackPanel>
+
+    <DataGrid Name="WarehouseGrid"
+              Margin="0,10,0,0"
+              AutoGenerateColumns="False"
+              IsReadOnly="True"
+              GridLinesVisibility="All">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="70"/>
+        <DataGridTextColumn Header="Запчасть" Binding="{Binding SparePart.Name}" Width="200"/>
+        <DataGridTextColumn Header="Артикул" Binding="{Binding SparePart.PartNumber}" Width="140"/>
+        <DataGridTextColumn Header="Совместимость" Binding="{Binding SparePart.Compatibility}" Width="200"/>
+        <DataGridTextColumn Header="Кол-во" Binding="{Binding Qty}" Width="90"/>
+        <DataGridTextColumn Header="Мин" Binding="{Binding MinQty}" Width="70"/>
+        <DataGridTextColumn Header="Локация" Binding="{Binding Location}" Width="100"/>
+        <DataGridTextColumn Header="Закупка ср." Binding="{Binding AvgPurchasePrice}" Width="110"/>
+        <DataGridTextColumn Header="Цена продажи" Binding="{Binding SparePart.SellPrice}" Width="110"/>
+      </DataGrid.Columns>
+    </DataGrid>
+
+  </DockPanel>
+</UserControl>

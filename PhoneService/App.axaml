@@ -1,0 +1,17 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:fluent="clr-namespace:Avalonia.Themes.Fluent;assembly=Avalonia.Themes.Fluent"
+             x:Class="PhoneService.App"
+             RequestedThemeVariant="Dark">
+
+  <Application.Styles>
+    <fluent:FluentTheme />
+
+    <!-- DataGrid стили (обязательны) -->
+    <StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.xaml"/>
+
+    <!-- Глобальный стиль как в Circus -->
+    <StyleInclude Source="avares://PhoneService/Styles/Global.axaml"/>
+  </Application.Styles>
+
+</Application>

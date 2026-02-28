@@ -1,0 +1,21 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PhoneService.WorkCreateEditWindow"
+        Width="420" Height="380"
+        Title="Работа/Услуга">
+  <StackPanel Margin="15" Spacing="8">
+    <TextBlock Text="Название"/>
+    <TextBox Name="NameTBX"/>
+
+    <TextBlock Text="Описание"/>
+    <TextBox Name="DescTBX" AcceptsReturn="True" Height="90"/>
+
+    <TextBlock Text="Цена"/>
+    <TextBox Name="PriceTBX"/>
+
+    <TextBlock Text="Длительность (мин)"/>
+    <TextBox Name="DurTBX"/>
+
+    <Button Content="Сохранить" Click="SaveBT" Margin="0,10,0,0"/>
+  </StackPanel>
+</Window>

@@ -1,0 +1,56 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="PhoneService.WareHouseComeCreateEditWindow"
+        Width="820" Height="560"
+        Title="Приход на склад">
+  <DockPanel Margin="10">
+
+    <!-- TOP form -->
+    <StackPanel DockPanel.Dock="Top" Spacing="6">
+      <StackPanel Orientation="Horizontal" Spacing="8">
+        <StackPanel Width="260" Spacing="4">
+          <TextBlock Text="Поставщик"/>
+          <ComboBox Name="SupplierCB" DisplayMemberBinding="{Binding Name}"/>
+        </StackPanel>
+
+        <StackPanel Width="200" Spacing="4">
+          <TextBlock Text="Документ"/>
+          <TextBox Name="DocTBX"/>
+        </StackPanel>
+
+        <StackPanel Width="300" Spacing="4">
+          <TextBlock Text="Комментарий"/>
+          <TextBox Name="CommentTBX"/>
+        </StackPanel>
+      </StackPanel>
+
+      <TextBlock Name="TotalTB" FontWeight="Bold"/>
+    </StackPanel>
+
+    <!-- LEFT actions -->
+    <StackPanel DockPanel.Dock="Left" Width="170" Margin="0,10,10,0" Spacing="8">
+      <TextBlock Text="Действия" FontWeight="Bold"/>
+      <Button Content="Добавить позицию" Click="AddItemBT"/>
+      <Button Content="Удалить позицию" Click="DeleteItemBT"/>
+      <Button Content="Сохранить" Click="SaveBT"/>
+      <Button Content="Закрыть" Click="CloseBT"/>
+    </StackPanel>
+
+    <!-- GRID -->
+    <DataGrid Name="ItemsGrid"
+              Margin="0,10,0,0"
+              AutoGenerateColumns="False"
+              IsReadOnly="True"
+              GridLinesVisibility="All">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="70"/>
+        <DataGridTextColumn Header="Запчасть" Binding="{Binding SparePart.Name}" Width="220"/>
+        <DataGridTextColumn Header="Артикул" Binding="{Binding SparePart.PartNumber}" Width="140"/>
+        <DataGridTextColumn Header="Кол-во" Binding="{Binding Qty}" Width="90"/>
+        <DataGridTextColumn Header="Цена закупки" Binding="{Binding PurchasePrice}" Width="120"/>
+        <DataGridTextColumn Header="Сумма" Binding="{Binding LineTotal}" Width="120"/>
+      </DataGrid.Columns>
+    </DataGrid>
+
+  </DockPanel>
+</Window>
